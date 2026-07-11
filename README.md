@@ -1,5 +1,3 @@
-# springbootA563D
-springbootA563D大学生心理测试系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
